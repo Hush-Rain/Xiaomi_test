@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Css/cotent.css">
+    <link rel="stylesheet" href="./iconfont/font_5162093_m6cg6lpiqfq/iconfont.css">
+</head>
+
+<body>
+    <!-- 顶部广告 start-->
+    <div class="header" id="Myad">
+        <a href="">
+            <img src="./images/advertisement.png" alt="">
+        </a>
+
+        <!-- 关闭广告按钮 -->
+        <button class="close_btn" onclick="CloseAd()">
+            X
+        </button>
+    </div>
+    <!-- 顶部广告 end-->
+
+    <!-- 黑色导航 start-->
+    <div class="black_nav">
+        <div class="wrap">
+            <!-- 左半边部分栏目 -->
+            <ul class="black_nav_left">
+                <li><a href="#">小米官网</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小米商城</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小米澎湃OS</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小米汽车</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">云服务</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">loT</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">有品</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小爱开放平台</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">资质证照</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">协议规则</a><span style="color:darkgray">|</span></li>
+                <li>
+                    <a href="#">下载app</a>
+                    <span style="color:darkgray">|</span>
+                    <div class="download">
+                        <img src="./images/download.png" alt="">
+                        <p>小米商城APP</p>
+                    </div>
+                    <div class="stri"></div>
+                </li>
+                <li><a href="#">Select Location</a></li>
+            </ul>
+            <!-- 右半边栏目 -->
+            <ul class="black_nav_right">
+                <li><a href="#">登录</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">注册</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">消息通知</a><span style="color:darkgray">|</span></li>
+                <li class="cart">
+                    <a href="#">
+                        <i class="iconfont icon-gouwuchekong"></i>
+                        购物车（0）
+                    </a>
+                    <div class="cart_list">
+                        购物车中还没有商品，赶紧选购吧
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <!-- 黑色导航 end-->
+
+    <!-- 白色导航 start -->
+    <div class="white_nav">
+        <div class="wrap">
+            <div class="logo">
+                <a href="https://www.mi.com/index.html" class="mi_home">
+                    <img src="./images/logo.webp" alt="" class="mi_logo">
+                </a>
+            </div>
+            <div class="nav_bar">
+                <ul>
+                    <li>XiaoMi手机</li>
+                    <li>REDMI手机</li>
+                    <li>电视</li>
+                    <li>笔记本</li>
+                    <li>平板</li>
+                    <li>家电</li>
+                    <li>路由器</li>
+                    <li>服务中心</li>
+                    <li>社区</li>
+                </ul>
+            </div>
+            <div class="search">
+                <input type="text" placeholder="冰箱">
+                <button class="iconfont icon-sousuo"></button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- 白色导航 end -->
+
+
+
+
+    <script>
+        //点击关闭按钮时，将hideclass添加到容器中，使其隐藏
+        function CloseAd() {
+            var ad = document.getElementById("Myad")
+            ad.classList.add("hide")
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

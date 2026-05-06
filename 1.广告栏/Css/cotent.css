@@ -1,0 +1,39 @@
+/* 顶部广告栏设置 */
+.header{
+    width: 100%;
+    height: 120px;
+    position: relative;
+    
+}
+
+/* 广告图片 */
+.header img{
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    position:absolute;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* 关闭广告按钮 */
+.close_btn{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 35px;
+    right: 70px;
+    border: 0px;
+    /* 提高显示层级 */
+    z-index: 10;
+    /* 使X完全居中 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 将hide的类设置为隐藏属性 */
+.hide{
+    display: none !important;
+}
+

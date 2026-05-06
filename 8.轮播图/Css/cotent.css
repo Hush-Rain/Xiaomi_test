@@ -1,0 +1,884 @@
+/* 顶部广告栏设置 */
+.header {
+    width: 100%;
+    height: 120px;
+    position: relative;
+
+}
+
+/* 广告图片 */
+.header img {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    position: absolute;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+/* 关闭广告按钮 */
+.close_btn {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 35px;
+    right: 70px;
+    border: 0px;
+    /* 提高显示层级 */
+    z-index: 10;
+    /* 使X完全居中 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 将hide的类设置为隐藏属性 */
+.hide {
+    display: none !important;
+}
+
+/* ------------------------------------------------ */
+
+/* 小米顶部黑色导航页面 */
+.black_nav {
+    height: 35px;
+    width: 100%;
+    background-color: #333;
+    line-height: 35px;
+    /*设置行高*/
+}
+
+/* 子容器高度调整和宽度设置 */
+.black_nav .wrap {
+    position: relative;
+    width: 1226px;
+    height: 35px;
+    margin: 0px;
+    left: 10%;
+}
+
+.black_nav span {
+    color: #424242;
+    margin: 0 3.6px;
+}
+
+.black_nav .black_nav_left {
+    float: left;
+    margin: 0px;
+}
+
+.black_nav .black_nav_right {
+    float: right;
+    margin: 0px;
+
+
+}
+
+.black_nav .wrap li {
+    float: left;
+    position: relative;
+}
+
+/* li标签设置 */
+.black_nav li {
+    position: relative;
+    list-style-type: none;
+    /*取消列表项目符号 */
+}
+
+/* 标签栏的每个导航词条 */
+.black_nav li a {
+    text-decoration: none;
+    /*取消下划线 */
+    color: #b0b0b0;
+    font-size: 13px;
+}
+
+/* 鼠标移动到首页标签时高亮显示文字,除了购物车的li标签 */
+.black_nav li:not(.cart):hover a {
+    color: #fff;
+}
+
+/* 下载栏容器设置 */
+.download {
+    width: 124px;
+    height: 0px;
+    /*默认不显示，设置为0高度 */
+    background-color: #fff;
+    box-shadow: 0 1px 5px #aaa;
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    margin-left: -62px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+/* 下载图片设置 */
+.download img {
+    width: 90px;
+    margin: 18px 17px 0;
+    text-align: center;
+}
+
+/* 下载的文本设置 */
+.download p {
+    color: #333;
+    font-size: 13px;
+    line-height: 14px;
+    text-align: center;
+    margin: 0px auto;
+    /* 调整文字位置 */
+}
+
+/* 鼠标移动到时显示图片和下方文字 */
+.black_nav_left li:hover>.download {
+    height: 148px;
+}
+
+/* 白色三角形的设置和布局 */
+.black_nav_left .stri {
+    width: 0px;
+    height: 0px;
+    border-top: 0px;
+    border-bottom: 8px solid #fff;
+    /*三角形的高*/
+    border-left: 8px solid transparent;
+    /*三角形的左半底长*/
+    border-right: 8px solid transparent;
+    /*三角形的右半底长 */
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    margin-left: -8px;
+    display: none;
+}
+
+/* 鼠标移动到时显示三角形 */
+.black_nav li:hover .stri {
+    display: block;
+}
+
+/* 购物车单元容器设置 */
+.black_nav .cart {
+    width: 120px;
+    height: 35px;
+    background-color: #424242;
+    margin-left: 25px;
+    z-index: 10;
+}
+
+/* 强行使字体图标和文字在li中对中 */
+.cart .iconfont {
+    margin-left: 20px;
+}
+
+/* 移动到购物车时显示白色背景 */
+.cart:hover {
+    background: #fff;
+}
+
+/* 移动到购物车时显示橙色字体 */
+.cart:hover a {
+    color: #ff6700;
+}
+
+/* 购物车下栏弹出页面设置 */
+.cart_list {
+    width: 316px;
+    height: 0px;
+    background-color: #fff;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    right: 0px;
+    top: 40px;
+    color: #424242;
+    overflow: hidden;
+    line-height: 100px;
+    text-align: center;
+}
+
+/* 鼠标移动到购物车时弹出下栏 */
+.cart:hover .cart_list {
+    height: 100px;
+}
+
+/* ------------------------------------------------ */
+/* 白色导航栏 */
+.white {
+    width: 100%;
+    height: 100px;
+    background-color: #fff;
+}
+
+/* 白色导航内子容器位置设置 */
+.white_nav .wrap {
+    position: relative;
+    width: 1226px;
+    height: 100px;
+    margin: 0px;
+    left: 10%;
+}
+
+/* logo容器设置 */
+.white_nav .logo {
+    width: 55px;
+    height: 55px;
+    margin-top: 22.5px;
+    background-color: #fff;
+    float: left;
+    position: absolute;
+    overflow: hidden;
+}
+
+/* logo图片设置 */
+.white_nav .logo .mi_home .mi_logo {
+    width: 55px;
+    height: 55px;
+    top: 0px;
+}
+
+/*白色导航文字栏容器*/
+.white_nav .nav_bar {
+    width: 800px;
+    height: 100px;
+    line-height: 100px;
+    float: left;
+    position: absolute;
+    /* 相对于父容器向右偏移100px */
+    left: 100px;
+    /* 让容器内的子元素相对父元素垂直居中 */
+    /* display: flex;
+    align-items: center; */
+}
+
+/* 搜索栏位置设置向右浮动 */
+.white_nav .search {
+    width: 296px;
+    height: 100px;
+    float: right;
+}
+
+/* bar下ul标签外外边框设置为0 */
+.white_nav .nav_bar ul {
+    margin: 0;
+}
+
+/* ul下每个li标签设置向左浮动，两两之间间距20px */
+.white_nav .nav_bar li {
+    float: left;
+    list-style: none;
+    padding: 0 10px;
+}
+
+/* 鼠标悬停li标签 */
+.white_nav .nav_bar li:hover {
+    color: #ff6700;
+    /* 文字变色 */
+    cursor: pointer;
+    /* 鼠标悬停变成小手 */
+}
+
+/* 右侧输入框布局设置 */
+.white_nav .search input {
+    width: 244px;
+    height: 50px;
+    float: left;
+    border: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    /* 表示元素的 width/height 会包含 内容(content)、内边距(padding) 和 边框(border) */
+    margin-top: 25px;
+    /* 使输入框居中 */
+    padding: 0 10px;
+    outline: none;
+    /* 选中输入框后不会出现边框 */
+    border-right: 0px;
+    /* 将输入框和搜索框重叠 */
+}
+
+/* 输入提交按钮设置 */
+.white_nav .search button {
+    width: 52px;
+    height: 50px;
+    float: right;
+    border: 1px solid #e0e0e0;
+    margin-top: 25px;
+    /* 使用搜索按钮居中 */
+}
+
+/* 鼠标悬停在搜索按钮时，改变按钮背景和字体颜色 */
+.white_nav .search button:hover {
+    background-color: #ff6700;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ------------------------------------------------ */
+/* banner start */
+/* banner最外层大容器设置 */
+.banner {
+    width: 100%;
+    height: 460px;
+}
+
+/* banner子容器设置大小设置，位置居中 */
+.banner .wrap {
+    width: 1226px;
+    height: 460px;
+    margin: 0px;
+    position: relative;
+    left: 10%;/* 使wrap容器相对居中 */
+}
+
+/* 图片宽度占满子容器 */
+.banner img {
+    width: 100%;
+}
+
+/* 侧边栏容器设置 */
+.banner .slide {
+    width: 234px;
+    height: 420px;
+    padding: 20px 0px;
+    /* 使侧边栏容器与上下之间留出一定间隔 */
+    background-color: rgba(105, 101, 101, 0.6);
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    z-index: 10;/* 使侧边栏在图片之上显示 */
+}
+
+/* ul下各标签设置无列表符号 */
+.banner .slide>ul {
+    list-style-type: none;
+    padding-left: 0px;
+    margin-top: 0;
+    /* 使ul标签紧贴着slide父容器 */
+}
+
+/* ul下li标签宽高，字体，对齐设置 */
+.banner .slide>ul>li {
+    height: 42px;
+    line-height: 42px;
+    text-align: left;
+    color: #fff;
+    font-size: 15px;
+    padding-left: 30px;
+    /* li标签内文本向右偏移20px */
+}
+
+/* 将箭头设置向右浮动 */
+.banner .slide i {
+    float: right;
+    padding-right: 20px;
+    /* 稍微向左调整 */
+}
+
+/* 鼠标悬停在li标签时，将该标签背景色设置为橙色 */
+.banner .slide>ul>li:hover {
+    background-color: #ff6700;
+}
+
+
+/* 侧边栏的弹出框容器 */
+.banner .slide_list {
+    width: 496px;
+    height: 462px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-left: none;
+    box-sizing: border-box;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+    position: absolute;
+    top: 0px;
+    left: 234px;
+    display: none;
+}
+
+/* 侧边栏的弹出框的ul标签宽高，内容分为两列摆放 */
+.slide_list ul {
+    width: 100%;
+    height: 100%;
+    padding-left: 20px;
+    column-count: 2;
+    /* 强制分为 2 列 */
+    column-gap: 0px;
+    /* 列与列之间的间距 */
+    column-fill: auto;
+    /* 分列填充方式为自动 */
+}
+
+/* 侧边栏的弹出框的li标签的宽高，每行行高设置 */
+.banner .slide_list ul li {
+    width: 240px;
+    height: 76px;
+    font-size: 14px;
+    overflow: hidden;
+    box-sizing: border-box;
+    line-height: 76px;
+}
+
+/* 侧边栏的弹出框的a标签取消下划线 */
+.slide_list li a {
+    text-decoration: none;
+}
+
+/* 弹出框的图片设置 */
+.slide_list li img {
+    width: 40px;
+    margin-top: 10px;
+}
+
+/* 弹出框的li中每行文本的设置 */
+.slide_list span {
+    color: #333;
+    padding-left: 15px;
+    position: relative;
+    top: -15px;
+}
+
+/* 鼠标悬停在li标签时，弹出相应的侧边栏的盒子 */
+.banner .slide>ul>li:hover .slide_list {
+    display: block;
+}
+
+/* 鼠标悬停在盒子内li标签时，相应文字变成橙色 */
+.banner .slide_list ul li:hover span {
+    color: #ff6700;
+}
+
+/* 轮播图 start */
+/* 轮播图的整个项目容器大小填满wrap */
+.banner .carousel{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+/* 轮播图的图片承载容器大小填满carousel */
+.carousel .imglist{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+/* a标签大小充满整个图片容器，绝对定位使所有图片重叠 */
+.carousel .imglist a{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    opacity: 0; /* 可选：配合透明度 *//* 默认情况下所有a标签和图片都不展示 */
+    transition: opacity 0.5s; /* 可选：增加淡入淡出效果 *//*当透明度发生改变时，用0.5s时间过渡*/
+}
+.carousel .leftBtn,.carousel .rightBtn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.carousel .leftBtn{
+    left: 244px;
+}
+.carousel .rightBtn{
+    right: 10px;
+}
+.carousel .leftBtn i,.carousel .rightBtn i{
+    color: #aaa;
+    font-size: 30px;
+}
+/* 鼠标悬停在前进和后退按钮时，箭头颜色变成白色 */
+.carousel .leftBtn:hover i,.carousel .rightBtn:hover i{
+    color: #fff;
+}
+
+/* 每个span代表的底部小圆效果设置 */
+.carousel .btnlist span{
+    display: block;/* 使span标签又行内样式转为块状元素 */
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background-color: #333;
+    border: 2px solid #5f5750;
+    cursor : pointer;/* 鼠标悬停时变成小手图标 */
+}
+/* 鼠标悬停在小圆时背景颜色变成浅灰色 */
+.carousel .btnlist span:hover{
+    background-color: #e0e0e0;
+}
+/* span容器的布局位置 */
+.carousel .btnlist{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;/* 使小圆横向排布 */
+    gap: 5px;
+}
+
+.show{
+    opacity: 1 !important;
+}
+.che{
+    background-color: #e0e0e0 !important;
+}
+
+
+
+
+
+
+/* 轮播图 end */
+
+/* ------------------------------------------------ */
+/* 下方广告栏 */
+/* 最外层大容器设置 */
+.ad{
+    width: 100%;
+    height: 170px;
+    background-color: white;
+    padding: 14px  0px;
+}
+/* 内容器wrap大小和位置布局 */
+.ad .wrap{
+    width: 1226px;
+    height: 100%;
+    position: relative;
+    left: 10%;/* 使wrap容器相对来说居中 */
+    background-color: #fff;
+}
+/* 容器内左边菜单栏容器设置 */
+.ad .ad_slide{
+    width: 234px;
+    height: 170px;
+    background-color: #5f5750;
+    padding: 3px;
+    box-sizing: border-box;
+    font-size: 12px;
+    float: left;
+}
+/* 整体ul容器的长宽与父容器ad_slide一致 */
+.ad .ad_slide ul{
+    width: 234px;
+    height: 170px;
+    margin: 0%;
+    padding-left: 18px;/* ul与左边的div父容器存在一定间隔 */
+    display: flex;/* 使li元素在ul容器内可以多列排布 */
+    flex-wrap: wrap;/* 使li元素在ul容器内可以多列排布 */
+}
+/* 为广告侧边栏的li标签设置大小,位置,排列 */
+.ad .ad_slide ul li{
+    list-style-type: none;/* 取消项目符号 */
+    float: flex;
+    width: 76px;
+    height: 82px;
+    padding-top: 18px;
+    box-sizing: border-box;
+    opacity: 0.7;
+}
+/* 取消a标签的下划线 */
+.ad .ad_slide ul li a{
+    text-decoration: none;
+}
+/* li标签下i标签字体大小，位置布局 */
+.ad .ad_slide ul li i{
+    font-size: 24px;
+    margin-bottom: 4px;
+    display: block;
+    padding-left: 13px;
+    color: #fff;
+}
+/* li标签下的p标签字体颜色改成白色 */
+.ad .ad_slide ul  li p{
+    color: #fff;
+}
+/* 鼠标悬停在li标签时，透明度改为不透明 */
+.ad .ad_slide ul li:hover{
+    opacity: 1;
+}
+/* 广告图片容器大小设置 */
+.ad .ad_img{
+    width: 316px;
+    height: 170px;
+    margin-left: 14.6px;
+    overflow: hidden;
+    float: left;
+}
+/* 容器中的图片设置填满容器 */
+.ad .ad_img img{
+    width: 100%;
+}
+
+/* 下方长条广告 */
+.ad2{
+    width: 100%;
+    height: 160px;/* wrap距离底部剩余10px */
+    background-color: #f1f1f1;
+    overflow: hidden;
+}
+/* 长条广告内容器wrap宽高布局设置 */
+.ad2 .wrap{
+    width: 1226px;
+    height: 120px;
+    position: relative;
+    left: 10%;
+    bottom: -30px;/* （180-120）/2=30，使wrap垂直居中 */
+}
+/* 图片充满整个容器 */
+.ad2 .wrap img{
+    width: 100%;
+}
+/* ------------------------------------------------ */
+
+/* 内容 */
+.content{
+    width: 100%;
+    background-color: #f1f1f1;
+    overflow: hidden;
+    padding: 4px 0 12px;
+}
+.content .wrap{
+    width: 1226px;
+    position: relative;
+    left: 10%;
+}
+/* 手机模块 */
+/* 全部的文字标题字体样式设置 */
+.content .title{
+    text-align: left;
+    color: #333;
+    font-size: 24px;
+    font-weight: 200;
+    line-height: 58px;
+}
+/* 手机容器（不包括标题的图片栏） */
+.content .smartphone .phone_box{
+    width: 100%;
+    height: 614px;
+}
+/* 手机容器下图片容器下的左边图片容器 */
+.content .smartphone .phone_box .box_left{
+    width: 234px;
+    height: 100%;
+    overflow: hidden;
+    float: left;
+}
+/* 左边容器的图片大小，填满整个父级容器 */
+.content .smartphone .phone_box .box_left img{
+    width: 100%;
+}
+/* 右半边承载项目的容器的大小 */
+.content .smartphone .phone_box .box_right{
+    width: 992px;
+    height: 614px;
+    float: left;
+}
+.content .smartphone .phone_box .box_right .item{
+    margin-left: 14px;
+    margin-bottom: 14px;
+    width: 234px;
+    height: 300px;
+    background: #fff;
+    float: left;
+    padding: 20px 0;
+    box-sizing: border-box;
+    transition: all 0.2 linear;/* 为鼠标悬浮动画铺垫 */
+}
+.content .smartphone .phone_box .box_right .item a{
+    text-decoration: none;
+}
+/* 鼠标悬浮在每个item项目时，有一个动画效果 */
+.content .smartphone .phone_box .box_right .item:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+/* 图片宽度填满容器 */
+.content .smartphone .phone_box .box_right .item img{
+    width: 160px;
+    display: block;      /* 将图片变为块级元素 */
+    margin: 0 auto;      /* 上下边距为0，左右边距自动，实现图片居中效果 */
+    margin-bottom: 19px;
+}
+/* 图片下方商品名称 */
+.content .smartphone .item_name{
+    width: 214px;
+    height: 21px;
+    color: #333;
+    line-height: 21px;
+    margin: 0 auto 2px;/* 上为0，左右自适应，下2px */
+    text-align: center;/* 使文本在p标签中居中 */
+}
+/* 图片下方商品描述 */
+.content .smartphone .item_desc{
+    width: 214px;
+    height: 18px;
+    color: #b0b0b0;
+    font-size: 12px;
+    line-height: 18px;
+    margin: 0px auto 10px;
+    text-align: center;
+}
+/* 图片下方商品价格 */
+.content .smartphone .item_price{
+    color: #ff6700;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ------------------------------------------------ */
+/* 整个容器的大小（不包括文字标题） */
+.home_appliances .appliances_box{
+    width: 100%;
+    height: 614px;
+}
+/* 左边两张图片容器的父级容器的大小设置 */
+.home_appliances .box_left{
+    width: 234px;
+    height: 100%;
+    overflow: hidden;
+    float: left;
+    display: flex;/* 使父容器下的子元素都为flex布局 */
+    flex-direction: column;/* 排序方式改为从上往下 */
+    gap: 14px;/* 项目之间间距14px */
+}
+/* 左边的每个图片容器的大小设置 */
+.home_appliances .box_left1,.home_appliances .box_left2{
+    width: 100%;
+    height: 300px;
+}
+/* 左边的每张图片的大小填满图片容器 */
+.home_appliances .box_left img{
+    width: 100%;
+}
+/* 右边承载所有项目的容器的大小 */
+.home_appliances .box_right{
+    float: left;
+    width: 992px;
+    height: 614px;
+}
+/* 右边每个项目大小和布局设置 */
+.home_appliances .box_right .item{
+    margin-left: 14px;
+    margin-bottom: 14px;
+    width: 234px;
+    height: 300px;
+    background: #fff;
+    float: left;
+    padding: 20px 0;
+    box-sizing: border-box;
+    transition: all 0.2 linear;/* 为鼠标悬浮动画铺垫 */
+}
+/* 右边项目中最后两个项目单独调整高度 */
+.home_appliances .box_right .item_last{
+    margin-bottom: 13px;
+    height: 143px;
+    padding: 0px;
+}
+/* 为a标签取消下划线 */
+.home_appliances .box_right a{
+    text-decoration: none;
+}
+/* 鼠标悬浮在每个item项目时，有一个动画效果 */
+.home_appliances .box_right .item:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* 图片宽度填满容器 */
+.home_appliances .box_right .item img{
+    width: 160px;
+    display: block;      /* 将图片变为块级元素 */
+    margin: 0 auto;      /* 上下边距为0，左右边距自动，实现图片居中效果 */
+    margin-bottom: 19px;
+}
+/* 图片下方商品名称 */
+.home_appliances .item_name{
+    width: 214px;
+    height: 21px;
+    color: #333;
+    line-height: 21px;
+    margin: 0 auto 2px;/* 上为0，左右自适应，下2px */
+    text-align: center;/* 使文本在p标签中居中 */
+}
+/* 图片下方商品描述 */
+.home_appliances .item_desc{
+    width: 214px;
+    height: 18px;
+    color: #b0b0b0;
+    font-size: 12px;
+    line-height: 18px;
+    margin: 0px auto 10px;
+    text-align: center;
+}
+/* 图片下方商品价格 */
+.home_appliances .item_price{
+    color: #ff6700;
+    font-size: 14px;
+    text-align: center;
+}
+/* 单独为右下角最后两个项目设置属性 */
+/* a标签的设置 */
+.home_appliances .box_right .item_last a{
+    width: 234px;
+    height: 143px;
+    display: flex;/* 实现a标签下的文字和图片左右分布 */
+    flex-direction: column;/* 主轴方向为从上到下 */
+    flex-wrap: wrap;/* 向下空间不够时可以进行换行 */
+    
+}
+/* 单独的图片大小设置 */
+.home_appliances .box_right .item_last img{
+    width: 100px;
+    display: block;      /* 将图片变为块级元素 */
+    margin: 0;
+    margin-top: 21.5px;/* 使图片相对居中 */
+}
+/* 单独的商品名称设置 */
+.home_appliances .item_last .item_name{
+    width: 80px;
+    height: 28px;
+    color: #333;
+    font-size: 12px;
+    line-height: 14px;
+    margin: 0 ;
+    margin-top: 37.5px;/* 使p标签相对居中 */
+    margin-left: 13.5px;/* 使p标签相对居中 */
+    text-align: center;/* 使文本在p标签中居中 */   
+}
+/* 单独的商品价格设置 */
+.home_appliances .item_last .item_price{
+    width: 80px;
+    height: 28px;
+    color: #ff6700;
+    font-size: 12px;
+    text-align: center;
+    margin: 0;
+    margin-top: 12px;/* 使p标签相对居中 */
+    margin-left: 13.5px;/* 使p标签相对居中 */
+}
+/* last2的“浏览”更多项目设置 */
+.home_appliances .item_last_left{
+    width: 107px;
+    height: 60px;
+    margin: auto;/* 使左边容器相对居中 */
+}
+.home_appliances .item_last_right{
+    width: 107px;
+    height: 143px;
+    margin: auto;/* 使右半容器相对居中 */
+}
+
+.home_appliances .item_last_left .p1{
+    color: #333;
+    font-size: 20px;
+    margin: 0px auto;/* 使文本1相对水平居中 */
+    margin-left: 15px;
+}
+.home_appliances .item_last_left .p2{
+    color: #5f5750;
+    font-size: 11px;
+    margin-left: 15px;
+}
+
+.home_appliances .item_last_right i{
+    color: #ff6700;
+    font-size: 50px;
+    position: relative;
+    left: 28.5px;
+    top: 46.5px;
+}

@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Css/cotent.css">
+    <link rel="stylesheet" href="./iconfont/font_5162093_m6cg6lpiqfq/iconfont.css">
+</head>
+
+<body>
+    <!-- 顶部广告 start-->
+    <div class="header" id="Myad">
+        <a href="">
+            <img src="./images/advertisement.png" alt="">
+        </a>
+
+        <!-- 关闭广告按钮 -->
+        <button class="close_btn" onclick="CloseAd()">
+            X
+        </button>
+    </div>
+    <!-- 顶部广告 end-->
+
+    <!-- 黑色导航 start-->
+    <div class="black_nav">
+        <div class="wrap">
+            <!-- 左半边部分栏目 -->
+            <ul class="black_nav_left">
+                <li><a href="#">小米官网</a><span style="color:darkgray">|</span></li>
+                <li><a href="https://www.mi.com/shop">小米商城</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小米澎湃OS</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小米汽车</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">云服务</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">loT</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">有品</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">小爱开放平台</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">资质证照</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">协议规则</a><span style="color:darkgray">|</span></li>
+                <li>
+                    <a href="#">下载app</a>
+                    <span style="color:darkgray">|</span>
+                    <div class="download">
+                        <img src="./images/download.png" alt="">
+                        <p>小米商城APP</p>
+                    </div>
+                    <div class="stri"></div>
+                </li>
+                <li><a href="#">Select Location</a></li>
+            </ul>
+            <!-- 右半边栏目 -->
+            <ul class="black_nav_right">
+                <li><a href="#">登录</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">注册</a><span style="color:darkgray">|</span></li>
+                <li><a href="#">消息通知</a><span style="color:darkgray">|</span></li>
+                <li class="cart">
+                    <a href="#">
+                        <i class="iconfont icon-gouwuchekong"></i>
+                        购物车（0）
+                    </a>
+                    <div class="cart_list">
+                        购物车中还没有商品，赶紧选购吧
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <!-- 黑色导航 end-->
+
+    <!-- 白色导航 start -->
+    <div class="white_nav">
+        <div class="wrap">
+            <div class="logo">
+                <a href="https://www.mi.com/index.html" class="mi_home">
+                    <img src="./images/logo.webp" alt="" class="mi_logo">
+                </a>
+            </div>
+            <div class="nav_bar">
+                <ul>
+                    <li>XiaoMi手机</li>
+                    <li>REDMI手机</li>
+                    <li>电视</li>
+                    <li>笔记本</li>
+                    <li>平板</li>
+                    <li>家电</li>
+                    <li>路由器</li>
+                    <li>服务中心</li>
+                    <li>社区</li>
+                </ul>
+            </div>
+            <div class="search">
+                <input type="text" placeholder="冰箱">
+                <button class="iconfont icon-sousuo"></button>
+            </div>
+        </div>
+    </div>
+    <!-- 白色导航 end -->
+
+
+    <!-- banner内容 start -->
+    <div class="banner">
+        <div class="wrap">
+            <div class="slide">
+                <ul>
+                    <li class="li1">
+                        手机<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list1.webp" alt="">
+                                        <span>XiaoMi数字旗舰</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">
+                        电视<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list2.webp" alt="">
+                                        <span>小米电视Pro</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">家电<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list3.png" alt="">
+                                        <span>小米空调</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">笔记本 平板 显示器<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list4.webp" alt="">
+                                        <span>REDMIBook Pro 16</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">出行 穿戴<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list5.webp" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">耳机 音箱<i class="iconfont icon-jiantou2"></i>
+                        <div class="slide_list">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>REDMI Buds 8</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <img src="./images/banner/slide_list6.jpg" alt="">
+                                        <span>Xiaomi Watch S5</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="li1">健康 儿童<i class="iconfont icon-jiantou2"></i></li>
+                    <li class="li1">生活 箱包<i class="iconfont icon-jiantou2"></i></li>
+                    <li class="li1">智能 路由器<i class="iconfont icon-jiantou2"></i></li>
+                    <li class="li1">电源 配件<i class="iconfont icon-jiantou2"></i></li>
+                </ul>
+            </div>
+            <!-- 轮播图 start-->
+            <div class="carousel">
+                <div class="imglist">
+                    <a href="#" class="show">
+                        <img src="./images/lunbo/1.png" alt="">
+                    </a>
+                    <a href="#">
+                        <img src="./images/lunbo/2.webp" alt="">
+                    </a>
+                    <a href="#">
+                        <img src="./images/lunbo/3.webp" alt="">
+                    </a>
+                    <a href="#">
+                        <img src="./images/lunbo/4.webp" alt="">
+                    </a>
+                    <a href="#">
+                        <img src="./images/lunbo/5.webp" alt="">
+                    </a>
+                    <a href="#">
+                        <img src="./images/lunbo/6.webp" alt="">
+                    </a>
+                    
+                </div>
+                <div class="leftBtn"><i class="iconfont icon-a-8_qianjinhoutui-copy"></i></div>
+                <div class="rightBtn"><i class="iconfont icon-a-8_qianjinhoutui"></i></div>
+                <div class="btnlist">
+                    <span class="che"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <!-- 轮播图 end -->
+
+
+        </div>
+    </div>
+    <!-- banner内容 end -->
+
+    <!-- 下方广告栏 start -->
+    <div class="ad">
+        <div class="wrap">
+            <div class="ad_slide">
+                <ul>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <i class="iconfont icon-shijian"></i>
+                            <p>保障服务</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="ad_img">
+                <a href="">
+                    <img src="./images/ad_down/ad1.jpg" alt="">
+                </a>
+            </div>
+            <div class="ad_img">
+                <a href="">
+                    <img src="./images/ad_down/ad2.png" alt="">
+                </a>
+            </div>
+            <div class="ad_img">
+                <a href="">
+                    <img src="./images/ad_down/ad3.png" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="ad2">
+        <div class="wrap">
+            <a href="">
+                <img src="./images/ad_down/ad4.webp" alt="">
+            </a>
+        </div>
+    </div>
+    <!-- 下方广告栏 end -->
+
+    <!-- 内容模块 start -->
+    <div class="content">
+        <div class="wrap">
+            <!-- 手机模块 start-->
+            <div class="smartphone">
+                <h3 class="title">手机</h3>
+                <div class="phone_box">
+                    <div class="box_left">
+                        <a href="">
+                            <img src="./images/smartphone/left.webp" alt="">
+                        </a>
+                    </div>
+                    <div class="box_right">
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/smartphone/right1.webp" alt="">
+                                <p class="item_name">REDMI K90 Max</p>
+                                <p class="item_desc">风冷双芯 性能魔王</p>
+                                <p class="item_price">3199元起</p>
+                            </a>
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- 手机模块 end-->
+
+            <!-- 家电模块 start -->
+            <div class="home_appliances">
+                <h3 class="title">家电</h3>
+                <div class="appliances_box">
+                    <div class="box_left">
+                        <div class="box_left1">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_left1.webp" alt="">
+                            </a>
+                        </div>
+                        <div class="box_left2">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_left2.webp" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="box_right">
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item">
+                            <a href="">
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_desc">288Hz超高刷、4+64G大存储 </p>
+                                <p class="item_price">4999元起</p>
+                            </a>
+                        </div>
+                        <div class="item item_last">
+                            <a href="">
+                                <p class="item_name">小米电视S pro Mini LED系列</p>
+                                <p class="item_price">4999元起</p>
+                                <img src="./images/home_aplliances/box_right.webp" alt="">
+                            </a>
+                        </div>
+                        <div class="item item_last">
+                            <a href="">
+                                <div class="item_last_left">
+                                    <p class="p1">浏览更多</p>
+                                    <p class="p2">热门</p>
+                                </div>
+
+                                <div class="item_last_right">
+                                    <i class="iconfont icon-gengduo"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 家电模块 end -->
+                <div class=""></div>
+            </div>
+
+        </div>
+        <!-- 内容模块 end -->
+
+
+
+
+
+
+
+        <script>
+            //点击关闭按钮时，将hideclass添加到容器中，使其隐藏
+            function CloseAd() {
+                var ad = document.getElementById("Myad")
+                ad.classList.add("hide")
+            }
+
+
+        </script>
+        <script src="./JavaScript/aaa.js"></script>
+
+</body>
+
+</html>
